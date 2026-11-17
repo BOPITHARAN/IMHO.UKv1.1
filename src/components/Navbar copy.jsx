@@ -1,0 +1,229 @@
+import React, { useState, useEffect } from 'react'
+import { Link, useLocation } from 'react-router-dom'
+import { useTheme } from '../contexts/ThemeContext'
+import { FaFacebookF, FaLinkedinIn, FaWhatsapp, FaInstagram } from "react-icons/fa";
+import imhologo from '../../assets/images/imho-logo.png'
+
+const Navbar = () => {
+  const [isOpen, setIsOpen] = useState(false)
+  const [scrolled, setScrolled] = useState(false)
+  const { isDark, toggleTheme } = useTheme()
+  const location = useLocation()
+
+  useEffect(() => {
+    const handleScroll = () => {
+      setScrolled(window.scrollY > 50)
+    }
+    window.addEventListener('scroll', handleScroll)
+    return () => window.removeEventListener('scroll', handleScroll)
+  }, [])
+
+  const navItems = [
+    {
+      name: 'Home',
+      path: '/'
+    },
+    {
+      name: 'Who we are',
+      path: '/about',
+      submenu: [
+        // { name: 'Contact Us', path: '/contact' },
+        { name: 'Our Story', path: '/about' },
+        { name: 'Our Team', path: '/about/team' },
+        // { name: 'FAQ', path: '/about/faq' }
+      ]
+    },
+    {
+      name: 'What We’re Doing',
+      path: '/projects',
+      // submenu: [
+      //   { name: 'Frontline Medical Support', path: '/projects/flood-relief' },
+      //   { name: 'Educational Programmes', path: '/projects/⁠Primary-Care' },
+      //   { name: 'Community Health programme  ', path: '/projects/⁠Educational-Assistance' },
+      // { name: '⁠Public Health Supports', path: '/projects/⁠Public-Health' },
+
+      // ]
+    },
+    {
+      name: 'Get Involved',
+      path: '/get-involved',
+    },
+    // {
+    //   name: 'Publications',
+    //   path: '/publications'
+    // },
+    {
+      name: 'News and Updates',
+      path: '/news'
+    },
+    {
+      name: 'Gallery',
+      path: '/gallery'
+    }
+  ]
+
+  return (
+    <nav className={`w-full z-50  duration-30`}>
+      <div className="container-max">
+        <div className="flex justify-between items-center py-4">
+          <img src={imhologo} alt="" width={150} />
+
+          {/* Desktop Navigation */}
+          <div className="hidden lg:flex items-center space-x-8">
+            {navItems.map((item) => (
+              <div key={item.name} className="relative group">
+                <Link
+                  to={item.path}
+                  className={`text-lg font-medium transition-colors duration-200 hover:text-primary-600 dark:hover:text-primary-400 ${location.pathname === item.path
+                    ? 'text-primary-600 dark:text-primary-400'
+                    : 'text-gray-700 dark:text-gray-300'
+                    }`}
+                >
+                  {item.name}
+                </Link>
+
+                {/* Dropdown Menu */}
+                {item.submenu && (
+                  <div className="absolute z-50 top-full left-0 mt-2 w-64 bg-white dark:bg-gray-800 rounded-lg shadow-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 transform translate-y-2 group-hover:translate-y-0">
+                    <div className="py-2">
+                      {item.submenu.map((subItem) => (
+                        <Link
+                          key={subItem.name}
+                          to={subItem.path}
+                          className="block px-4 py-2 text-sm text-gray-700 dark:text-gray-300 hover:bg-gray-50 dark:hover:bg-gray-700 hover:text-primary-600 dark:hover:text-primary-400 transition-colors duration-200"
+                        >
+                          {subItem.name}
+                        </Link>
+                      ))}
+                    </div>
+                  </div>
+                )}
+              </div>
+            ))}
+          </div>
+
+          
+          <div className="hidden lg:flex items-center space-x-2 ml-6">
+            <a
+              href="https://www.facebook.com/share/19oE8nLYtV/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-gray-600 hover:text-blue-600 transition-colors"
+            >
+              <FaFacebookF size={18} />
+            </a>
+
+            <a
+              href="https://www.linkedin.com/in/imho-uk-5394bb381"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-gray-600 hover:text-blue-700 transition-colors"
+            >
+              <FaLinkedinIn size={18} />
+            </a>
+
+            <a
+              href="https://www.instagram.com/imho_co_uk"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-gray-600 hover:text-pink-600 transition-colors"
+            >
+              <FaInstagram size={18} />
+            </a>
+
+            <a
+              href="https://wa.me/447775811232"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-gray-600 hover:text-green-600 transition-colors"
+            >
+              <FaWhatsapp size={18} />
+            </a>
+          </div>
+
+          {/* Right side buttons */}
+          <div className="flex items-center space-x-4">
+            {/* Theme Toggle */}
+            <button
+              onClick={toggleTheme}
+              className="p-2 rounded-lg bg-gray-100 dark:bg-gray-800 hover:bg-gray-200 dark:hover:bg-gray-700 transition-colors duration-200"
+              aria-label="Toggle theme"
+            >
+              {isDark ? (
+                <svg className="w-5 h-5 text-yellow-500" fill="currentColor" viewBox="0 0 20 20">
+                  <path fillRule="evenodd" d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" clipRule="evenodd" />
+                </svg>
+              ) : (
+                <svg className="w-5 h-5 text-gray-700" fill="currentColor" viewBox="0 0 20 20">
+                  <path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z" />
+                </svg>
+              )}
+            </button>
+
+            {/* Donate Button */}
+            <Link to="/donate" className="btn-primary hidden sm:inline-block">
+              Donate Now
+            </Link>
+
+            {/* Mobile menu button */}
+            <button
+              onClick={() => setIsOpen(!isOpen)}
+              className="lg:hidden p-2 rounded-lg bg-gray-100 dark:bg-gray-800 hover:bg-gray-200 dark:hover:bg-gray-700 transition-colors duration-200"
+              aria-label="Toggle menu"
+            >
+              <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                {isOpen ? (
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
+                ) : (
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 6h16M4 12h16M4 18h16" />
+                )}
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        {/* Mobile Navigation */}
+        {isOpen && (
+          <div className="lg:hidden bg-white dark:bg-gray-900 border-t dark:border-gray-800">
+            <div className="py-4 space-y-2">
+              {navItems.map((item) => (
+                <div key={item.name}>
+                  <Link
+                    to={item.path}
+                    className="block px-4 py-2 text-gray-700 dark:text-gray-300 hover:bg-gray-50 dark:hover:bg-gray-800 hover:text-primary-600 dark:hover:text-primary-400 transition-colors duration-200"
+                    onClick={() => setIsOpen(false)}
+                  >
+                    {item.name}
+                  </Link>
+                  {item.submenu && (
+                    <div className="pl-6 space-y-1">
+                      {item.submenu.map((subItem) => (
+                        <Link
+                          key={subItem.name}
+                          to={subItem.path}
+                          className="block px-4 py-1 text-sm text-gray-600 dark:text-gray-400 hover:text-primary-600 dark:hover:text-primary-400 transition-colors duration-200"
+                          onClick={() => setIsOpen(false)}
+                        >
+                          {subItem.name}
+                        </Link>
+                      ))}
+                    </div>
+                  )}
+                </div>
+              ))}
+              <Link
+                to="/donate"
+                className="block mx-4 mt-4 btn-primary text-center"
+                onClick={() => setIsOpen(false)}
+              >
+                Donate Now
+              </Link>
+            </div>
+          </div>
+        )}
+      </div>
+    </nav>
+  )
+}
+
+export default Navbar
