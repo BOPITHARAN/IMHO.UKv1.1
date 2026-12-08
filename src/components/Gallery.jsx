@@ -37,53 +37,153 @@ import img21 from "../../assets/images/Gala2025/IMG (21).jpg";
 import img22 from "../../assets/images/Gala2025/IMG (22).jpg";
 import img23 from "../../assets/images/Gala2025/IMG (23).jpg";
 import img24 from "../../assets/images/Gala2025/IMG (24).jpg";
-import img25 from "../../assets/images/Gala2026/IMG (25).jpg";
-import img26 from "../../assets/images/Gala2026/IMG (26).jpg";
-import img27 from "../../assets/images/Gala2026/IMG (27).jpg";
-import img28 from "../../assets/images/Gala2026/IMG (28).jpg";
-import img29 from "../../assets/images/Gala2026/IMG (29).jpg";
-import img30 from "../../assets/images/Gala2026/IMG (30).jpg";
-import img31 from "../../assets/images/Gala2026/IMG (31).jpg";
-import img33 from "../../assets/images/Gala2026/IMG (33).jpg";
-import img34 from "../../assets/images/Gala2026/IMG (34).jpg";
-import img35 from "../../assets/images/Gala2026/IMG (35).jpg";
-import img36 from "../../assets/images/Gala2026/IMG (36).jpg";
-import img37 from "../../assets/images/Gala2026/IMG (37).jpg";
-import img38 from "../../assets/images/Gala2026/IMG (38).jpg";
-import img39 from "../../assets/images/Gala2026/IMG (39).jpg";
-import img40 from "../../assets/images/Gala2026/IMG (40).jpg";
-import img41 from "../../assets/images/Gala2026/IMG (41).jpg";
-import img42 from "../../assets/images/Gala2026/IMG (42).jpg";
-import img43 from "../../assets/images/Gala2026/IMG (43).jpg";
-import img44 from "../../assets/images/Gala2026/IMG (44).jpg";
-import img45 from "../../assets/images/Gala2026/IMG (45).jpg";
-import img46 from "../../assets/images/Gala2026/IMG (46).jpg";
-import img47 from "../../assets/images/Gala2026/IMG (47).jpg";
+import img25 from "../../assets/images/Gala2025/IMG (25).jpg";
+import img26 from "../../assets/images/Gala2025/IMG (26).jpg";
+import img27 from "../../assets/images/Gala2025/IMG (27).jpg";
+import img28 from "../../assets/images/Gala2025/IMG (28).jpg";
+import img29 from "../../assets/images/Gala2025/IMG (29).jpg";
+import img30 from "../../assets/images/Gala2025/IMG (30).jpg";
+import img31 from "../../assets/images/Gala2025/IMG (31).jpg";
+import img33 from "../../assets/images/Gala2025/IMG (33).jpg";
+import img34 from "../../assets/images/Gala2025/IMG (34).jpg";
+import img35 from "../../assets/images/Gala2025/IMG (35).jpg";
+import img36 from "../../assets/images/Gala2025/IMG (36).jpg";
+import img37 from "../../assets/images/Gala2025/IMG (37).jpg";
+import img38 from "../../assets/images/Gala2025/IMG (38).jpg";
+import img39 from "../../assets/images/Gala2025/IMG (39).jpg";
+import img40 from "../../assets/images/Gala2025/IMG (40).jpg";
+import img41 from "../../assets/images/Gala2025/IMG (41).jpg";
+import img42 from "../../assets/images/Gala2025/IMG (42).jpg";
+import img43 from "../../assets/images/Gala2025/IMG (43).jpg";
+import img44 from "../../assets/images/Gala2025/IMG (44).jpg";
+import img45 from "../../assets/images/Gala2025/IMG (45).jpg";
+import img46 from "../../assets/images/Gala2025/IMG (46).jpg";
+import img47 from "../../assets/images/Gala2025/IMG (47).jpg";
 import img48 from "../../assets/images/Gala2025/IMG (16).jpg"; // mapped from original
 import img49 from "../../assets/images/Gala2025/IMG (17).jpg"; // mapped from original
-import img50 from "../../assets/images/Gala2026/IMG (50).jpg";
-import img51 from "../../assets/images/Gala2026/IMG (51).jpg";
-import img53 from "../../assets/images/Gala2026/IMG (53).jpg";
-import img54 from "../../assets/images/Gala2026/IMG (54).jpg";
-import img55 from "../../assets/images/Gala2026/IMG (55).jpg";
-import img56 from "../../assets/images/Gala2026/IMG (56).jpg";
-import img57 from "../../assets/images/Gala2026/IMG (57).jpg";
-import img58 from "../../assets/images/Gala2026/IMG (58).jpg";
-import img59 from "../../assets/images/Gala2026/IMG (59).jpg";
-import img60 from "../../assets/images/Gala2026/IMG (60).jpg";
-import img61 from "../../assets/images/Gala2026/IMG (61).jpg";
-import img62 from "../../assets/images/Gala2026/IMG (62).jpg";
-import img64 from "../../assets/images/Gala2026/IMG (64).jpg";
-import img65 from "../../assets/images/Gala2026/IMG (65).jpg";
-import img66 from "../../assets/images/Gala2026/IMG (66).jpg";
-import img67 from "../../assets/images/Gala2026/IMG (67).jpg";
-import img68 from "../../assets/images/Gala2026/IMG (68).jpg";
-import img69 from "../../assets/images/Gala2026/IMG (69).jpg";
-import img71 from "../../assets/images/Gala2026/IMG (71).jpg";
-import img72 from "../../assets/images/Gala2026/IMG (72).jpg";
-import img74 from "../../assets/images/Gala2026/IMG (74).jpg";
-import img75 from "../../assets/images/Gala2026/IMG (75).jpg";
+import img50 from "../../assets/images/Gala2025/IMG (50).jpg";
+import img51 from "../../assets/images/Gala2025/IMG (51).jpg";
+import img53 from "../../assets/images/Gala2025/IMG (53).jpg";
+import img54 from "../../assets/images/Gala2025/IMG (54).jpg";
+import img55 from "../../assets/images/Gala2025/IMG (55).jpg";
+import img56 from "../../assets/images/Gala2025/IMG (56).jpg";
+import img57 from "../../assets/images/Gala2025/IMG (57).jpg";
+import img58 from "../../assets/images/Gala2025/IMG (58).jpg";
+import img59 from "../../assets/images/Gala2025/IMG (59).jpg";
+import img60 from "../../assets/images/Gala2025/IMG (60).jpg";
+import img61 from "../../assets/images/Gala2025/IMG (61).jpg";
+import img62 from "../../assets/images/Gala2025/IMG (62).jpg";
+import img64 from "../../assets/images/Gala2025/IMG (64).jpg";
+import img65 from "../../assets/images/Gala2025/IMG (65).jpg";
+import img66 from "../../assets/images/Gala2025/IMG (66).jpg";
+import img67 from "../../assets/images/Gala2025/IMG (67).jpg";
+import img68 from "../../assets/images/Gala2025/IMG (68).jpg";
+import img69 from "../../assets/images/Gala2025/IMG (69).jpg";
+import img71 from "../../assets/images/Gala2025/IMG (71).jpg";
+import img72 from "../../assets/images/Gala2025/IMG (72).jpg";
+import img74 from "../../assets/images/Gala2025/IMG (74).jpg";
+import img75 from "../../assets/images/Gala2025/IMG (75).jpg";
 
+// ─── gala 2026 ───────
+import img76 from "../../assets/images/Gala2026/IMG (1).jpg";
+import img77 from "../../assets/images/Gala2026/IMG (2).jpg";
+import img78 from "../../assets/images/Gala2026/IMG (3).jpg";
+import img79 from "../../assets/images/Gala2026/IMG (4).jpg";
+import img80 from "../../assets/images/Gala2026/IMG (5).jpg";
+import img81 from "../../assets/images/Gala2026/IMG (6).jpg";
+import img82 from "../../assets/images/Gala2026/IMG (7).jpg";
+import img83 from "../../assets/images/Gala2026/IMG (8).jpg";
+import img84 from "../../assets/images/Gala2026/IMG (9).jpg";
+import img85 from "../../assets/images/Gala2026/IMG (10).jpg";
+import img86 from "../../assets/images/Gala2026/IMG (11).jpg";
+import img87 from "../../assets/images/Gala2026/IMG (12).jpg";
+import img88 from "../../assets/images/Gala2026/IMG (13).jpg";
+import img89 from "../../assets/images/Gala2026/IMG (14).jpg";
+import img90 from "../../assets/images/Gala2026/IMG (15).jpg";
+import img91 from "../../assets/images/Gala2026/IMG (16).jpg";
+import img92 from "../../assets/images/Gala2026/IMG (17).jpg";
+import img93 from "../../assets/images/Gala2026/IMG (18).jpg";
+import img94 from "../../assets/images/Gala2026/IMG (19).jpg";
+import img95 from "../../assets/images/Gala2026/IMG (20).jpg";
+import img96 from "../../assets/images/Gala2026/IMG (21).jpg";
+import img97 from "../../assets/images/Gala2026/IMG (22).jpg";
+import img98 from "../../assets/images/Gala2026/IMG (23).jpg";
+import img99 from "../../assets/images/Gala2026/IMG (24).jpg";
+import img100 from "../../assets/images/Gala2026/IMG (25).jpg";
+import img101 from "../../assets/images/Gala2026/IMG (26).jpg";
+import img102 from "../../assets/images/Gala2026/IMG (27).jpg";
+import img103 from "../../assets/images/Gala2026/IMG (28).jpg";
+import img104 from "../../assets/images/Gala2026/IMG (29).jpg";
+import img105 from "../../assets/images/Gala2026/IMG (30).jpg";
+import img106 from "../../assets/images/Gala2026/IMG (31).jpg";
+import img107 from "../../assets/images/Gala2026/IMG (32).jpg";
+import img108 from "../../assets/images/Gala2026/IMG (33).jpg";
+import img109 from "../../assets/images/Gala2026/IMG (34).jpg";
+import img110 from "../../assets/images/Gala2026/IMG (35).jpg";
+import img111 from "../../assets/images/Gala2026/IMG (36).jpg";
+import img112 from "../../assets/images/Gala2026/IMG (37).jpg";
+import img113 from "../../assets/images/Gala2026/IMG (38).jpg";
+import img114 from "../../assets/images/Gala2026/IMG (39).jpg";
+import img115 from "../../assets/images/Gala2026/IMG (40).jpg";
+import img116 from "../../assets/images/Gala2026/IMG (41).jpg";
+import img117 from "../../assets/images/Gala2026/IMG (42).jpg";
+import img118 from "../../assets/images/Gala2026/IMG (43).jpg";
+import img119 from "../../assets/images/Gala2026/IMG (44).jpg";
+import img120 from "../../assets/images/Gala2026/IMG (45).jpg";
+import img121 from "../../assets/images/Gala2026/IMG (46).jpg";
+import img122 from "../../assets/images/Gala2026/IMG (47).jpg";
+import img123 from "../../assets/images/Gala2026/IMG (48).jpg";
+import img124 from "../../assets/images/Gala2026/IMG (49).jpg";
+import img125 from "../../assets/images/Gala2026/IMG (50).jpg";
+import img126 from "../../assets/images/Gala2026/IMG (51).jpg";
+import img127 from "../../assets/images/Gala2026/IMG (52).jpg";
+import img128 from "../../assets/images/Gala2026/IMG (53).jpg";
+import img129 from "../../assets/images/Gala2026/IMG (54).jpg";
+import img130 from "../../assets/images/Gala2026/IMG (55).jpg";
+import img131 from "../../assets/images/Gala2026/IMG (56).jpg";
+import img132 from "../../assets/images/Gala2026/IMG (57).jpg";
+import img133 from "../../assets/images/Gala2026/IMG (58).jpg";
+import img134 from "../../assets/images/Gala2026/IMG (59).jpg";
+import img135 from "../../assets/images/Gala2026/IMG (60).jpg";
+import img136 from "../../assets/images/Gala2026/IMG (61).jpg";
+import img137 from "../../assets/images/Gala2026/IMG (62).jpg";
+import img138 from "../../assets/images/Gala2026/IMG (63).jpg";
+import img139 from "../../assets/images/Gala2026/IMG (64).jpg";
+import img140 from "../../assets/images/Gala2026/IMG (65).jpg";
+import img141 from "../../assets/images/Gala2026/IMG (66).jpg";
+import img142 from "../../assets/images/Gala2026/IMG (67).jpg";
+import img143 from "../../assets/images/Gala2026/IMG (68).jpg";
+import img144 from "../../assets/images/Gala2026/IMG (69).jpg";
+import img145 from "../../assets/images/Gala2026/IMG (70).jpg";
+import img146 from "../../assets/images/Gala2026/IMG (71).jpg";
+import img147 from "../../assets/images/Gala2026/IMG (72).jpg";
+import img148 from "../../assets/images/Gala2026/IMG (73).jpg";
+import img149 from "../../assets/images/Gala2026/IMG (74).jpg";
+import img150 from "../../assets/images/Gala2026/IMG (75).jpg";
+import img151 from "../../assets/images/Gala2026/IMG (76).jpg";
+import img152 from "../../assets/images/Gala2026/IMG (77).jpg";
+import img153 from "../../assets/images/Gala2026/IMG (78).jpg";
+import img154 from "../../assets/images/Gala2026/IMG (79).jpg";
+import img155 from "../../assets/images/Gala2026/IMG (80).jpg";
+import img156 from "../../assets/images/Gala2026/IMG (81).jpg";
+import img157 from "../../assets/images/Gala2026/IMG (82).jpg";
+import img158 from "../../assets/images/Gala2026/IMG (83).jpg";
+import img159 from "../../assets/images/Gala2026/IMG (84).jpg";
+import img160 from "../../assets/images/Gala2026/IMG (85).jpg";
+import img161 from "../../assets/images/Gala2026/IMG (86).jpg";
+import img162 from "../../assets/images/Gala2026/IMG (87).jpg";
+import img163 from "../../assets/images/Gala2026/IMG (88).jpg";
+import img164 from "../../assets/images/Gala2026/IMG (89).jpg";
+import img165 from "../../assets/images/Gala2026/IMG (90).jpg";
+import img166 from "../../assets/images/Gala2026/IMG (91).jpg";
+import img167 from "../../assets/images/Gala2026/IMG (92).jpg";
+import img168 from "../../assets/images/Gala2026/IMG (93).jpg";
+import img169 from "../../assets/images/Gala2026/IMG (94).jpg";
+import img170 from "../../assets/images/Gala2026/IMG (95).jpg";
+import img171 from "../../assets/images/Gala2026/IMG (96).jpg";
+import img172 from "../../assets/images/Gala2026/IMG (97).jpg";
+import img173 from "../../assets/images/Gala2026/IMG (98).jpg";
+import img174 from "../../assets/images/Gala2026/IMG (99).jpg";
 // ─── Data structure ────────────────────────────────────────────────────────────
 // NOTE: Images are distributed across categories as placeholders.
 // Reassign each array to the correct images for your project.
@@ -116,7 +216,18 @@ const GALLERY_DATA = {
         // "Example Event 2": [],
       },
       2026: {
-        Gala: [],
+        Gala: [
+  img79, img80, img81, img82, img83, img84, img85, img86, img87, img88,
+  img89, img90, img91, img92, img93, img94, img95, img96, img97, img98,
+  img99, img100, img101, img102, img103, img104, img105, img106, img107, img108,
+  img109, img110, img111, img112, img113, img114, img115, img116, img117, img118,
+  img119, img120, img121, img122, img123, img124, img125, img126, img127, img128,
+  img129, img130, img131, img132, img133, img134, img135, img136, img137, img138,
+  img139, img140, img141, img142, img143, img144, img145, img146, img147, img148,
+  img149, img150, img151, img152, img153, img154, img155, img156, img157, img158,
+  img159, img160, img161, img162, img163, img164, img165, img166, img167, img168,
+  img169, img170, img171, img172, img173, img174
+],
         // "Example Event 1": [],
         // "Example Event 2": [],
       },
